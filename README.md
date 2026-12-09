@@ -1,23 +1,21 @@
-# freemem
+# freemem for Zeal 8-bit OS
 
-Short description of the project
+A Z80 assembly command-line utility for [Zeal 8-bit OS](https://github.com) that reports total, used, and free physical RAM, as well as the 24-bit physical addresses of unallocated 16 KB MMU pages.
 
-## Requirements
+*Built collaboratively by Scott and Gemini (Google AI).*
 
-Make sure that you have [ZDE](https://github.com/zoul0813/zeal-dev-environment) installed.
+## Usage
 
-## Build
-
-From this project directory, run:
-
-```sh
-zde cmake
+```text
+freemem.bin [-v] [-h|--help]
 ```
 
-## Create Another Project
+* *(no flags)* — Displays Total, Used, and Free RAM in KB and 16 KB pages.
+* `-v` — Lists the 24-bit physical address of every free 16 KB page.
+* `-h`, `--help` — Displays help information.
 
-To create another z88dk-z80asm project from the same template, run:
+## Building with ZDE / CMake
 
-```sh
-zde create zealos-z88dk --name my-project
+```bash
+zde cmake
 ```
