@@ -1,0 +1,13 @@
+.TH freemem 1 "07 Dec 2026" freemem "freemem manual"
+.SH NAME
+freemem \- Short description of the project
+.SH SYNOPSIS
+freemem
+.SH DESCRIPTION
+Short description of the project
+.SH OPTIONS
+
+.SH SEE ALSO
+
+.SH BUGS
+No known bugs.
