@@ -19,3 +19,8 @@ freemem.bin [-v] [-h|--help]
 ```bash
 zde cmake
 ```
+
+## Documentation
+
+* [Line-by-Line Z80 Assembly Guide](doc/freemem_z80_line_by_line_guide.pdf)
+* [Hex Memory Maps & CPU Register State Diagrams](doc/freemem_hex_and_register_diagrams.pdf)
