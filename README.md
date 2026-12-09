@@ -14,7 +14,7 @@ freemem.bin [-v] [-h|--help]
 * `-v` — Lists the 24-bit physical address of every free 16 KB page.
 * `-h`, `--help` — Displays help information.
 
-## Building with ZDE / CMake
+## Building with [ZDE](https://github.com/zoul0813/zeal-dev-environment) / CMake
 
 ```bash
 zde cmake
