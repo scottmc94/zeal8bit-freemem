@@ -4,6 +4,8 @@ A Z80 assembly command-line utility for [Zeal 8-bit OS](https://github.com) that
 
 *Built collaboratively by Scott and Gemini (Google AI).*
 
+<img width="464" height="412" alt="freemem" src="https://github.com/user-attachments/assets/bd0fb369-3819-4588-a8f6-d8725f5c05a3" />
+
 ## Usage
 
 ```text
